@@ -31,9 +31,6 @@
 | :--- | :--- | :--- | :---: |
 | **RAG against the Machine** <!-- When public, replace with: [**RAG against the Machine**](https://github.com/BilalOrabi/rag-against-the-machine) --> | Local Retrieval-Augmented Generation pipeline over codebase & docs — AST/Markdown chunking, BM25 retrieval, IoU/Recall@k evaluation, and local `Qwen3-0.6B` generation. | `Python` `PyTorch` `BM25` `Qwen3` `Pydantic` | `WIP · Private` |
 | [**call_me_maybe**](https://github.com/BilalOrabi/call_me_maybe) | LLM function calling via **constrained decoding** — guiding models to produce structured, reliable tool calls. | `Python` `LLMs` `Constrained Decoding` | `Public` |
-| [**Exploring-OpenCode**](https://github.com/BilalOrabi/Exploring-OpenCode) | Exploration of agentic coding workflows with OpenCode — composable skills, `AGENTS.md` context rules, custom agents, TypeScript plugins, MCP servers, and safety guardrails. | `OpenCode` `MCP` `TypeScript` `Agent Skills` | `Public` |
-| [**AI-Engineering-Mentor**](https://github.com/BilalOrabi/AI-Engineering-Mentor) | Structured 8-stage AI engineering and mentorship workflow covering planning, system design, debugging, code review, and retrospectives. | `Prompt Systems` `Workflows` `Engineering` | `Public` |
-
 ---
 
 <p align="center">
